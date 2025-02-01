@@ -2,12 +2,13 @@
 
 ## [🏠 Home](Home)
 
-### Alerts
+#### Alerts
 - [⚠️ Alert View](Alert-View)
 - [⚠️ Complex Alert View](Complex-Alert-View)
 
-###
-[⚙️ Setup Guide](Setup-Guide)
-[💡 FAQ](FAQ)
-[📌 Best Practices](Best-Practices)
-[🔗 External Resource](https://example.com)
+####
+- [Coordinator](Coordinator)
+
+####
+- [📌 Best Practices](Best-Practices)
+- [🔗 External Resource](https://youtu.be/b1oC7sLIgpI?si=mnOQO0NKv3N8prTD)
