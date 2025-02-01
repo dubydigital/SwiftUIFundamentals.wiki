@@ -7,7 +7,7 @@
 - [⚠️ Complex Alert View](Complex-Alert-View)
 
 ###
-- [⚙️ Setup Guide](Setup-Guide)
-- [💡 FAQ](FAQ)
-- [📌 Best Practices](Best-Practices)
-- [🔗 External Resource](https://example.com)
+[⚙️ Setup Guide](Setup-Guide)
+[💡 FAQ](FAQ)
+[📌 Best Practices](Best-Practices)
+[🔗 External Resource](https://example.com)
