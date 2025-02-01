@@ -1,7 +1,7 @@
 # 📚 Documentation
 
 - [🏠 Home](Home)
-- [📄 Getting Started](Getting-Started)
+- [⚠️ Alert View](Alert-View)
 - [⚙️ Setup Guide](Setup-Guide)
 - [💡 FAQ](FAQ)
 - [📌 Best Practices](Best-Practices)
