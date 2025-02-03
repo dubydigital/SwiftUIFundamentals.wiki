@@ -17,6 +17,7 @@
 - [Text & Label](Text-&-Label)
 
 ##### Navigation
+- [NavigationView](NavigationView)
 - [NavigationStack](NavigationStack)
 - [NavigationSplitView](NavigationSplitView)
 
