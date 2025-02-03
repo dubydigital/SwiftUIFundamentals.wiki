@@ -2,6 +2,9 @@
 
 ## [🏠 Home](Home)
 
+#### Buttons Views
+- [Buttons & Views](Buttons-&-Views)
+
 #### Alerts
 - [🅰️ Alert View](Alert-View)
 - [🅰️ Complex Alert View](Complex-Alert-View)
