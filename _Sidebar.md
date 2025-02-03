@@ -18,7 +18,7 @@
 
 ##### Navigation
 - [NavigationStack](NavigationStack)
-- [NavigationSplitView](NavigationStackView)
+- [NavigationSplitView](NavigationSplitView)
 
 
 ##### Links
