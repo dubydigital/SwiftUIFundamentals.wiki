@@ -3,6 +3,7 @@
 ### [🏠 Home](Home)
 
 [Appetizers Walkthrough Notes](https://github.com/dubydigital/SwiftUIFundamentals/wiki/Appetizers-Walkthrough-Notes)
+- [Model](Model)
 
 ##### Buttons Views
 - [Buttons & Views](Buttons-&-Views)
