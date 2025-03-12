@@ -1,6 +1,8 @@
 Sample API:
 https://seanallen-course-backend.herokuapp.com/swiftui-fundamentals/appetizers
 
+>Tip: (Pro Tip: Add a JSON Pretty extension to your chrome or browser)
+
 ```
 {
     "request": [
