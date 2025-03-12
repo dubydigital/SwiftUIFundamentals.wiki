@@ -4,6 +4,7 @@
 
 [Appetizers Walkthrough Notes](https://github.com/dubydigital/SwiftUIFundamentals/wiki/Appetizers-Walkthrough-Notes)
 - [Model API](Model-API)
+- [Model](Model)
 
 ##### Buttons Views
 - [Buttons & Views](Buttons-&-Views)
