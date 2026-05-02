@@ -1,6 +1,21 @@
 # Buttons & Views 
 Simple button and View samples
 
+
+## Button
+```
+Button {
+    print("tapped")
+} label: {
+    Text("Text")
+        .frame(width: 280, height: 50)
+        .background(Color.white)
+        .font(.system(size.20, weight: .bold, design: .default))
+        .cornerRadius(10)
+
+}
+```
+
 ```
 import SwiftUI
 

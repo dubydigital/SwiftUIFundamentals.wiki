@@ -43,14 +43,16 @@ Contains `body: some View`
 Adds a spacer that can push view elements in a stack. 
 
 ### SFSymbols
+- Download: https://developer.apple.com/sf-symbols/
 - SFSymbol usage sample
 ```
 Image(systemName: "sunset.fill")
                     .renderingMode(.original)
                     .resizable()
-                    .aspectRatio(contentMode: .fit)
+                    .aspectRatio(contentMode: .fit) // fits image
                     .frame(width: 40, height: 40)
 ```
+* "Optionally, specify color `.foregroundStyle(.white)`"
 
 ### Colors
 - LinearGradient
@@ -61,6 +63,14 @@ Image(systemName: "sunset.fill")
                 endPoint: .bottomTrailing)
             .edgesIgnoringSafeArea(.all)
 ```
+- Create Color Set:
+    - Click on Assets.xcassets
+    - + new color set 
+    - give it a custom name, select Any and Dark appearance
+    - Added to a color folder in your xcassets
+    - use it like so:  <br>
+    `Color("mdGreen")
+    .foregroundStyle(Color("mdGreen"))`
 
-From the halls of montezuma to the  shores of 
-tripolh 
+## Modifiers
+- foregroundSytle: `.foregroundStyle(.white)`
