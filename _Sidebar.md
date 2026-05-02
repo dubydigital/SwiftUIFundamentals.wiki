@@ -2,9 +2,8 @@
 
 ### [🏠 Home](Home)
 
-[Appetizers Walkthrough Notes](https://github.com/dubydigital/SwiftUIFundamentals/wiki/Appetizers-Walkthrough-Notes)
-- [Model API](Model-API)
-- [Model](Model)
+##### Basics
+- [Basics](Basics)
 
 ##### Buttons Views
 - [Buttons & Views](Buttons-&-Views)
@@ -25,6 +24,9 @@
 - [NavigationStack](NavigationStack)
 - [NavigationSplitView](NavigationSplitView)
 
+[Appetizers Walkthrough Notes](https://github.com/dubydigital/SwiftUIFundamentals/wiki/Appetizers-Walkthrough-Notes)
+- [Model API](Model-API)
+- [Model](Model)
 
 ##### Links
 - [🔗 External Resource](https://youtu.be/b1oC7sLIgpI?si=mnOQO0NKv3N8prTD)

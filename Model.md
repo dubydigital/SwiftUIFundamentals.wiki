@@ -2,8 +2,9 @@
 * Encodable for manipulating data
 * Codable both
 
+```
 /*
- "  imageURL": "https://seanallen-course-backend.herokuapp.com/images/appetizers/asian-flank-steak.jpg",
+    "imageURL": "https://seanallen-course-backend.herokuapp.com/images/appetizers/asian-flank-steak.jpg",
     "description": "This perfectly thin cut just melts in your mouth.",
     "calories": 300,
     "protein": 14,
@@ -24,3 +25,4 @@ struct Appetizer: Decodable  {
     let carbs: Int
      
 }
+```
