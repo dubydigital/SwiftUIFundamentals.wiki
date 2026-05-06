@@ -18,11 +18,38 @@ SwiftUI basic concepts.
 - @State
 - @Binding
 - @StateObject
-- @OBservedObject
+- @ObservedObject
 - @EnvironmentObject
 
+
 ## Breakdowns
+### @State 
+`@State private var isNight = false`
+
+### @Binding
+```
+struct BackgroundView: View {
+    @Binding var isNight: Bool
+    var body: some View {
+        LinearGradient(
+            gradient: Gradient(colors: [isNight ? .black : .blue, isNight ? .gray : Color("lightBlue")]),
+            startPoint: .topLeading,
+            endPoint: .bottomTrailing)
+        .edgesIgnoringSafeArea(.all)
+    }
+}
+// used like...
+struct ContentView: View {
+    @State private var isNight = false
+        var body: some View {
+            ZStack {
+                BackgroundView(isNight: $isNight)
+            ...
+```
+
 ### ContentView:  
+ℹ️ \*Views are Structs, use @State to give them state, Views get destroyed and build\*
+
 Contains `body: some View`
     
 ### Stacks:  
@@ -38,7 +65,8 @@ Contains `body: some View`
     ```
 
 - HSTack
-- ZStack 
+- ZStack  <br>
+    ⚠️ zstacks should have no more than 10 views including spacer()
 - Spacer <br>
 Adds a spacer that can push view elements in a stack. 
 
@@ -73,4 +101,22 @@ Image(systemName: "sunset.fill")
     .foregroundStyle(Color("mdGreen"))`
 
 ## Modifiers
-- foregroundSytle: `.foregroundStyle(.white)`
+- padding
+- foregroundSytle: .foregroundStyle(.white)
+```
+Image(systemName: imageName)
+                .renderingMode(.original) // Renders original color
+                .resizable() // Resizable to frame
+                .aspectRatio(contentMode: .fit)  // makes it fit within a frame.
+                .frame(width: 40, height: 40) 
+                .foregroundColor(.white) // additional color
+
+// .ignoreSafeArea sample
+var body: some View {
+    LinearGradient(
+            gradient: Gradient(colors: [isNight ? .black : .blue, isNight ? .gray : Color("lightBlue")]),
+            startPoint: .topLeading,
+            endPoint: .bottomTrailing)
+        .ignoresSafeArea()
+}
+```
