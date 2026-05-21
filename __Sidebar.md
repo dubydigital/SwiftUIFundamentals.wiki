@@ -3,7 +3,7 @@
 ### [🏠 Home](Home)
 
 ##### Basics
-- [Basics](Basics)
+- [Basics](1_1_Basics)
 
 ##### Buttons Views
 - [Buttons & Views](Buttons-&-Views)

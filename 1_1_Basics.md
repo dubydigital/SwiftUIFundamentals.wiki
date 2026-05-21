@@ -91,6 +91,14 @@ Image(systemName: "sunset.fill")
                 endPoint: .bottomTrailing)
             .edgesIgnoringSafeArea(.all)
 ```
+- Alternate Gradient
+```
+ // Alternate Gradient
+        ContainerRelativeShape()
+            .fill(isNight ? Color.black.gradient : Color.blue.gradient)
+            .ignoresSafeArea()
+```
+
 - Create Color Set:
     - Click on Assets.xcassets
     - + new color set 
@@ -100,7 +108,29 @@ Image(systemName: "sunset.fill")
     `Color("mdGreen")
     .foregroundStyle(Color("mdGreen"))`
 
+- symbolRendiringMode
+    - .hierarchical
+        `.foregroundStyle(.green)`
+    - .palette
+        `.foregroundStyle(.pink, .orang, .green)`
+
+
 ## Modifiers
+ℹ️ \*Some Elements have specific modifiers, i.e. Text().bold\*
+
+- Order of modifiers
+```
+Text(title)
+    .frame(width: 280, height: 50)
+    .background(backgroundColor)
+    .foregroundColor(textColor)
+    .font(.systerm(size: 20, weight: .bold))
+    .cornerRadius(10)
+```
+// View Modifiers 
+- .onAppear()
+
+
 - padding
 - foregroundSytle: .foregroundStyle(.white)
 ```
@@ -120,3 +150,5 @@ var body: some View {
         .ignoresSafeArea()
 }
 ```
+
+## ViewBuilders 
