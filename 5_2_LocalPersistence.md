@@ -1,10 +1,33 @@
-# 5 2 Local Persistence
+# 5.2 Local Persistence
 
-Local persistence stores app data on device so it can survive app restarts or work offline.
+Local persistence keeps important data available even after app relaunch or network loss.
 
-## Tiny Example
+## Sample Topics
+
+### Core Data
+Object graph persistence for complex local data models.
 
 ```swift
-try data.write(to: fileURL)
-let saved = try Data(contentsOf: fileURL)
+let request = NSFetchRequest<UserEntity>(entityName: "UserEntity")
+```
+
+### SwiftData
+Modern Swift-native model persistence.
+
+```swift
+@Query var notes: [Note]
+```
+
+### Syncing
+Keeps local and remote data aligned.
+
+```swift
+try await syncEngine.sync()
+```
+
+### Offline-first architecture
+Designs the local store as the primary source of truth.
+
+```swift
+let items = try await localStore.fetchItems()
 ```

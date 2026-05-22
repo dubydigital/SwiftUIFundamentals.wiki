@@ -1,9 +1,26 @@
-# 7 3 Crash Debugging
+# 7.3 Crash Debugging
 
-Crash debugging uses logs, stack traces, and symbolication to find the code path that caused a failure.
+Crash debugging turns crash reports into actionable fixes.
 
-## Tiny Example
+## Sample Topics
+
+### Symbolication
+Converts crash addresses into readable function names and lines.
 
 ```swift
-assert(userID != nil, "Expected user id")
+// Upload dSYM files for symbolicated crash reports
+```
+
+### Crash logs
+Reports that show where and why the app crashed.
+
+```swift
+// Inspect exception type and crashed thread
+```
+
+### Analytics
+Runtime data that helps identify crash patterns.
+
+```swift
+analytics.track("crash_context", properties: ["screen": screen])
 ```

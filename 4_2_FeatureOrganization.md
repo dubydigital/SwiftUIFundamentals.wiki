@@ -1,10 +1,26 @@
-# 4 2 Feature Organization
+# 4.2 Feature Organization
 
-Feature organization groups files by user-facing capability instead of scattering related code across generic folders.
+Feature organization keeps related code together and makes ownership clearer.
 
-## Tiny Example
+## Sample Topics
+
+### Modularization
+Splits the app into smaller independent modules.
 
 ```swift
-// Features/Profile/ProfileView.swift
-// Features/Profile/ProfileViewModel.swift
+import ProfileFeature
+```
+
+### Feature folders
+Groups views, models, services, and tests by product feature.
+
+```swift
+// Features/Search/SearchView.swift
+```
+
+### Shared components
+Reusable UI or utility code shared across multiple features.
+
+```swift
+struct PrimaryButton: View { var body: some View { Text("Continue") } }
 ```

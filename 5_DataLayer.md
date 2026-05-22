@@ -1,12 +1,26 @@
 # 5 Data Layer
 
-The data layer manages API calls, persistence, caching, models, and transformation between remote and local data.
+The data layer handles remote APIs, local storage, caching, and sync concerns.
 
-## Tiny Example
+## Sample Topics
+
+### API Layer
+Encapsulates request construction, decoding, and server errors.
 
 ```swift
-struct Repository {
-    let api: APIClient
-    let cache: Cache
-}
+let user = try await api.fetchUser()
+```
+
+### Local Persistence
+Stores data locally for offline access and fast loading.
+
+```swift
+try context.save()
+```
+
+### Caching
+Keeps temporary copies of data to improve speed and reduce repeated work.
+
+```swift
+cache.setObject(image, forKey: key)
 ```

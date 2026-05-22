@@ -1,10 +1,33 @@
 # 6 Testing
 
-Testing verifies behavior, catches regressions, and makes refactoring safer.
+Testing gives confidence that app behavior stays correct as code changes.
 
-## Tiny Example
+## Sample Topics
+
+### Unit Testing
+Tests small pieces of logic in isolation.
 
 ```swift
-import XCTest
-XCTAssertEqual(2 + 2, 4)
+XCTAssertEqual(calculator.add(1, 1), 2)
+```
+
+### UI Testing
+Automates user flows through the app interface.
+
+```swift
+XCUIApplication().buttons["Login"].tap()
+```
+
+### Snapshot Testing
+Detects unintended visual changes.
+
+```swift
+// assertSnapshot(matching: view, as: .image)
+```
+
+### Performance Testing
+Measures speed, memory, launch time, and scrolling behavior.
+
+```swift
+measure { _ = expensiveWork() }
 ```

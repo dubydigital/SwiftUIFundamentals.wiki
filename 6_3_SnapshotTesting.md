@@ -1,10 +1,12 @@
-# 6 3 Snapshot Testing
+# 6.3 Snapshot Testing
 
-Snapshot testing compares rendered UI output against a known reference to catch visual regressions.
+Snapshot testing compares rendered UI to a known reference output.
 
-## Tiny Example
+## Sample Topics
+
+### Visual regression testing
+Catches accidental UI changes caused by code updates.
 
 ```swift
-// assertSnapshot(of: view, as: .image)
-let view = ContentView()
+// assertSnapshot(matching: ProfileView(), as: .image)
 ```

@@ -1,11 +1,33 @@
-# 8 6 Map Kit
+# 8.6 MapKit
 
-MapKit displays maps, annotations, routes, regions, and location-based UI.
+MapKit adds maps, annotations, locations, and routes to apps.
 
-## Tiny Example
+## Sample Topics
+
+### Map
+Displays map content in SwiftUI or UIKit.
 
 ```swift
-Map {
-    Marker("Austin", coordinate: coordinate)
-}
+Map(position: $position)
+```
+
+### Annotations
+Marks points of interest.
+
+```swift
+Marker("Home", coordinate: coordinate)
+```
+
+### Regions
+Defines the visible map area.
+
+```swift
+let region = MKCoordinateRegion(center: coordinate, span: span)
+```
+
+### Directions
+Calculates routes between locations.
+
+```swift
+let request = MKDirections.Request()
 ```

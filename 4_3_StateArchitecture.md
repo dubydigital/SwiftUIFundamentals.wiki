@@ -1,11 +1,26 @@
-# 4 3 State Architecture
+# 4.3 State Architecture
 
-State architecture defines the source of truth and how actions update app state over time.
+State architecture defines how state is stored, mutated, observed, and shared.
 
-## Tiny Example
+## Sample Topics
+
+### Single source of truth
+One authoritative location owns a piece of state.
 
 ```swift
-struct AppState {
-    var isLoggedIn = false
-}
+@State private var selectedID: UUID?
+```
+
+### Unidirectional data flow
+State flows down, actions flow up, and updates happen predictably.
+
+```swift
+Button("Save") { viewModel.send(.saveTapped) }
+```
+
+### Reactive systems
+Reactive systems update consumers when state or events change.
+
+```swift
+@Published var items: [Item] = []
 ```

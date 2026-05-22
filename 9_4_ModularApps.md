@@ -1,10 +1,26 @@
-# 9 4 Modular Apps
+# 9.4 Modular apps
 
-Modular apps split code into packages or frameworks to improve ownership, build times, and reuse.
+Modular apps split code into focused pieces that can build and evolve independently.
 
-## Tiny Example
+## Sample Topics
+
+### Feature modules
+Modules containing one product feature.
+
+```swift
+import SearchFeature
+```
+
+### Shared modules
+Reusable modules used by many features.
 
 ```swift
 import DesignSystem
-import Networking
+```
+
+### Package boundaries
+Rules controlling what each module exposes.
+
+```swift
+public struct PrimaryButton: View { }
 ```

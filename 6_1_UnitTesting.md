@@ -1,11 +1,26 @@
-# 6 1 Unit Testing
+# 6.1 Unit Testing
 
-Unit testing checks small pieces of logic in isolation, usually with mocked dependencies.
+Unit testing verifies isolated logic without needing the full app to run.
 
-## Tiny Example
+## Sample Topics
+
+### XCTest
+Apple's standard testing framework.
 
 ```swift
-func testTotal() {
-    XCTAssertEqual(cart.total, 25)
-}
+func testExample() { XCTAssertTrue(true) }
+```
+
+### Mocking
+Replaces real dependencies with predictable test versions.
+
+```swift
+let api = MockAPIClient(result: .success(user))
+```
+
+### Dependency injection
+Makes it possible to inject mocks into the code being tested.
+
+```swift
+let vm = ViewModel(api: MockAPIClient())
 ```

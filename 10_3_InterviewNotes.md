@@ -1,9 +1,26 @@
-# 10 3 Interview Notes
+# 10.3 Interview Notes
 
-Interview notes collect explanations, tradeoffs, and examples for common iOS engineering topics.
+Interview notes help explain concepts clearly under pressure.
 
-## Tiny Example
+## Sample Topics
+
+### ARC questions
+Memory management topics like weak references and retain cycles.
 
 ```swift
-// ARC: strong keeps alive, weak avoids cycles.
+onComplete = { [weak self] in self?.finish() }
+```
+
+### Concurrency questions
+Async/await, actors, tasks, and main thread safety.
+
+```swift
+@MainActor final class ViewModel: ObservableObject {}
+```
+
+### Architecture tradeoffs
+Why one architecture pattern may fit better than another.
+
+```swift
+// MVVM: simple; TCA: more structure for complex state
 ```

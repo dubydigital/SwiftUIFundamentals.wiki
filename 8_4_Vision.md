@@ -1,10 +1,33 @@
-# 8 4 Vision
+# 8.4 Vision
 
-Vision analyzes images and video for tasks like text recognition, object detection, and face detection.
+Vision analyzes images and video for visual understanding tasks.
 
-## Tiny Example
+## Sample Topics
+
+### Image requests
+Requests define the visual analysis to perform.
+
+```swift
+let request = VNDetectFaceRectanglesRequest()
+```
+
+### Text recognition
+Finds and reads text in images.
 
 ```swift
 let request = VNRecognizeTextRequest()
-let handler = VNImageRequestHandler(cgImage: image)
+```
+
+### Object detection
+Locates recognized objects in images or frames.
+
+```swift
+// Use VNCoreMLRequest with an object detection model
+```
+
+### VNRequest
+Base request type for Vision operations.
+
+```swift
+let requests: [VNRequest] = [request]
 ```

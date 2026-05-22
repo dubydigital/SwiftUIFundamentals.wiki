@@ -1,10 +1,26 @@
-# 5 3 Caching
+# 5.3 Caching
 
-Caching stores reusable data temporarily to reduce network calls, improve speed, and support smoother experiences.
+Caching improves performance by reusing previously loaded data.
 
-## Tiny Example
+## Sample Topics
+
+### Memory caching
+Fast temporary cache that disappears when memory is reclaimed or app exits.
 
 ```swift
 let cache = NSCache<NSString, UIImage>()
-cache.setObject(image, forKey: "avatar")
+```
+
+### Disk caching
+Persistent cache stored on device storage.
+
+```swift
+try data.write(to: fileURL)
+```
+
+### Image caching
+Avoids repeatedly downloading or decoding images.
+
+```swift
+imageCache.setObject(image, forKey: url.absoluteString as NSString)
 ```

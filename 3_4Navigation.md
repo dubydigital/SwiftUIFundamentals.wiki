@@ -1,11 +1,33 @@
-# 3 4Navigation
+# 3.4 Navigation
 
-Navigation is how SwiftUI moves between screens using stacks, links, paths, and routing state.
+Navigation controls how users move between screens and how routes are modeled.
 
-## Tiny Example
+## Sample Topics
+
+### NavigationStack
+Modern stack-based navigation for pushing and popping screens.
 
 ```swift
-NavigationStack {
-    NavigationLink("Details", value: "item")
-}
+NavigationStack { Text("Home") }
+```
+
+### Routing
+Routing maps app destinations to concrete screens.
+
+```swift
+enum Route { case detail(id: UUID) }
+```
+
+### Deep linking
+Deep linking opens a specific screen from an external URL or notification.
+
+```swift
+.onOpenURL { url in handle(url) }
+```
+
+### Coordinators
+Coordinators centralize navigation decisions outside individual views.
+
+```swift
+coordinator.showProfile(userID)
 ```

@@ -1,10 +1,33 @@
-# 8 2 Core Animation
+# 8.2 Core Animation
 
-Core Animation powers efficient layer-based animations and visual rendering under UIKit and SwiftUI.
+Core Animation powers efficient animations and compositing using layers.
 
-## Tiny Example
+## Sample Topics
+
+### CALayer
+The backing layer used for drawing and compositing.
 
 ```swift
-view.layer.cornerRadius = 12
-view.layer.opacity = 0.9
+view.layer.cornerRadius = 16
+```
+
+### CABasicAnimation
+A simple animation between two values.
+
+```swift
+let animation = CABasicAnimation(keyPath: "opacity")
+```
+
+### Timing
+Controls duration, curve, and pacing.
+
+```swift
+animation.duration = 0.25
+```
+
+### Compositing
+Combines layers efficiently on screen.
+
+```swift
+view.layer.masksToBounds = true
 ```

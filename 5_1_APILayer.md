@@ -1,10 +1,33 @@
-# 5 1 API Layer
+# 5.1 API Layer
 
-The API layer builds requests, sends them, decodes responses, and handles errors consistently.
+The API layer standardizes how network requests and responses are handled.
 
-## Tiny Example
+## Sample Topics
+
+### Request building
+Creates URLs, headers, methods, query parameters, and bodies.
 
 ```swift
-let request = URLRequest(url: url)
-let (data, _) = try await URLSession.shared.data(for: request)
+var request = URLRequest(url: url)
+```
+
+### Middleware
+Shared logic such as auth headers, logging, or request modification.
+
+```swift
+request.setValue(token, forHTTPHeaderField: "Authorization")
+```
+
+### Error handling
+Converts server, network, and decoding failures into meaningful errors.
+
+```swift
+guard http.statusCode == 200 else { throw APIError.badStatus }
+```
+
+### Pagination
+Loads large lists in pages instead of all at once.
+
+```swift
+let pageURL = base.appending(queryItems: [.init(name: "page", value: "2")])
 ```
