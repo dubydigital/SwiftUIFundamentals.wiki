@@ -15,7 +15,7 @@
 
 #### [1. Swift Fundamentals](1_SwiftLanguageFundamentals) 
 - [1.1 Syntax & Basics](1_1_SyntaxBasics)
-- [1.2 Value vs Reference Semantics](1_2_ValueVsReferenceSemantics.md)
+- [1.2 Value vs Reference Semantics](1_2_ValueVsReferenceSemantics)
 - [1.3 Memory Management](1_3_MemoryManagement)
 - [1.4 Protocol-Oriented Programming](1_4_ProtocolOrientedProgramming)
 - [1.5 Generics](1_5_Generics)
