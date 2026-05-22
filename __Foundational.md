@@ -23,5 +23,4 @@ ZStack {
 ## Struct
 ℹ️ \*Structs always get created and deleted, is more light weight \*
 
-
 ## ViewTrees
