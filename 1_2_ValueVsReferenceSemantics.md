@@ -1,7 +1,10 @@
-# 1.2 Value vs Reference Semantics
+# 1 2 Value Vs Reference Semantics
 
-##  Structs
-##  Classes
-##  Copy behavior
-##  Mutability
-##  Identity vs equality
+Value vs reference semantics explains the difference between copying data and sharing object identity.
+
+## Tiny Example
+
+```swift
+struct User { var name: String }
+let user = User(name: "Sam")
+```

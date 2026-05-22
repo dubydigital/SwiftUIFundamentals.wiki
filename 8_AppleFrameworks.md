@@ -1,10 +1,10 @@
 # 8 Apple Frameworks
-- [8.1 Combine](8_1_Combine)
-- [8.2 Core Animation](8_2_CoreAnimation)
-- [8.3 Core ML](8_3_CoreML)
-- [8.4 Vision](8_4_Vision)
-- [8.5 AVFoundation](8_5_AVFoundation)
-- [8.6 MapKit](8_6_MapKit)
-- [8.7 WidgetKit](8_7_WidgetKit)
-- [8.8 ActivityKit](8_8_ActivityKit)
-- [8.9 CloudKit](8_9_CloudKit)
+
+Apple frameworks provide specialized system capabilities such as media, maps, machine learning, widgets, and cloud data.
+
+## Tiny Example
+
+```swift
+import Foundation
+// Import the framework needed by the feature.
+```
